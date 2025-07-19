@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/Users/HP/IdeaProjects/BrototypeTestNG">
+        <classes>
+            <class name="testNGbasicprogram.testNGsampleprogram"></class>
+            <class name="testNGbasicprogram.login"></class>
+            <class name="testNGbasicprogram.emailreport"></class>
+            <class name="testNGbasicprogram.companies"></class>
+              <class name="testNGbasicprogram.multipleCompanies"></class>
+            <class name="testNGbasicprogram.testmultiple"></class>
+
+        </classes>
+    </test>
+</suite>
